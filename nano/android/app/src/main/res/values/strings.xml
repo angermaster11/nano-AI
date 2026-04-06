@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Replace the value below with your actual Web Client ID from:
+        Google Cloud Console → APIs & Services → Credentials → OAuth 2.0 Client IDs → Web client (auto created by Google Service)
+
+        Steps:
+        1. Go to https://console.cloud.google.com/
+        2. Select your project (or create one)
+        3. APIs & Services → Credentials
+        4. Under "OAuth 2.0 Client IDs" find the entry of type "Web application"
+        5. Copy the "Client ID" value and paste it below
+        6. Also go to your Supabase Dashboard → Authentication → Providers → Google
+           and paste the same Web Client ID + Secret there
+    -->
+    <string name="default_web_client_id">519596741786-s1sua2nq0q2o2683aeml2plbrn6hj9ue.apps.googleusercontent.com</string>
+</resources>

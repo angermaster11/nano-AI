@@ -1,0 +1,134 @@
+# ─────────────────────────────────────────────
+#  nano-ai  •  monorepo .gitignore
+# ─────────────────────────────────────────────
+
+# Test / notebook directory (contains API keys — never push)
+backend/test/
+
+# ── OS ───────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editors ────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# ══════════════════════════════════════════════
+#  BACKEND  (FastAPI / Python)
+# ══════════════════════════════════════════════
+backend/app/.env
+backend/.env
+backend/**/.env
+*.env
+
+# Python byte-code & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+
+# Jupyter
+.ipynb_checkpoints/
+backend/test/**/.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# ══════════════════════════════════════════════
+#  FRONTEND  (Flutter / Dart)
+# ══════════════════════════════════════════════
+
+# Flutter build output
+nano/build/
+nano/.dart_tool/
+nano/.flutter-plugins
+nano/.flutter-plugins-dependencies
+nano/.packages
+nano/pubspec.lock
+
+# Generated files
+nano/lib/generated_plugin_registrant.dart
+nano/**/*.g.dart
+nano/**/*.freezed.dart
+
+# Android
+nano/android/.gradle/
+nano/android/local.properties
+nano/android/key.properties
+nano/android/app/google-services.json
+nano/android/app/release/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# iOS
+nano/ios/Pods/
+nano/ios/.symlinks/
+nano/ios/Flutter/flutter_export_environment.sh
+nano/ios/Flutter/Generated.xcconfig
+nano/ios/Runner/GoogleService-Info.plist
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+nano/macos/Flutter/ephemeral/
+nano/macos/Pods/
+
+# Windows
+nano/windows/flutter/generated_plugin_registrant.cc
+nano/windows/flutter/generated_plugin_registrant.h
+nano/windows/flutter/generated_plugins.cmake
+
+# Linux
+nano/linux/flutter/generated_plugin_registrant.cc
+nano/linux/flutter/generated_plugin_registrant.h
+nano/linux/flutter/generated_plugins.cmake
+
+# Web
+nano/web/
+
+# Secrets / Firebase
+google-services.json
+GoogleService-Info.plist
+
+# ══════════════════════════════════════════════
+#  MISC
+# ══════════════════════════════════════════════
+*.bak
+*.tmp
+*.orig
+node_modules/
