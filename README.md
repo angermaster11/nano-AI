@@ -336,7 +336,7 @@ create table chat_messages (
 - Never commit `.env` files — they are in `.gitignore`
 - Use **Gmail App Passwords** (not your account password) — enable 2FA first
 - `SERVICE_ROLE` key has full DB access — keep it server-side only
-- Rotate `OPENAI_API_KEY` if accidentally exposed hh
+- Rotate `OPENAI_API_KEY` if accidentally exposed 
 
 ---
 
